@@ -5,6 +5,11 @@
   "notifications": {
     "muted": [
       {
+        "id": "已提交 1 个文件: feat(automation): 人工调度时取消目标口靠口与预留占用任务",
+        "title": "已提交 1 个文件: feat(automation): 人工调度时取消目标口靠口与预留占用任务",
+        "verbatim": false
+      },
+      {
         "id": "已提交 29 个文件: 摄像头事件计入申通算法识别",
         "title": "已提交 29 个文件: 摄像头事件计入申通算法识别",
         "verbatim": false
