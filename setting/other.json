@@ -15,6 +15,11 @@
         "verbatim": false
       },
       {
+        "id": "sqls 仍未安装",
+        "title": "sqls 仍未安装",
+        "verbatim": false
+      },
+      {
         "id": "tools-install-marksman",
         "title": "Marksman (Markdown) installed",
         "verbatim": false
