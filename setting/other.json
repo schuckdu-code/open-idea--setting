@@ -1,0 +1,19 @@
+{
+  "general": {
+    "openProjectIn": "new"
+  },
+  "notifications": {
+    "muted": [
+      {
+        "id": "tools-install-marksman",
+        "title": "Marksman (Markdown) installed",
+        "verbatim": false
+      },
+      {
+        "id": "vcs.branch-update",
+        "title": "已更新 1 个分支",
+        "verbatim": false
+      }
+    ]
+  }
+}

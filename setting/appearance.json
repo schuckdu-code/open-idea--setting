@@ -1,0 +1,9 @@
+{
+  "appearance": {
+    "locale": "zh",
+    "theme": "dark",
+    "uiFontFamily": "OpenMono Nerd",
+    "uiFontSize": 12,
+    "useCustomFont": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "editor": {
+    "colorOverrides": {
+      "dark": {
+        "java.docComment": {
+          "foreground": "#13991f"
+        },
+        "java.functionCall": {
+          "foreground": "#b18cfe"
+        },
+        "java.identifier": {
+          "foreground": "#3a88fe"
+        },
+        "java.reassignedLocal": {
+          "foreground": "#3a88fe"
+        },
+        "java.staticField": {
+          "foreground": "#be38f3"
+        }
+      }
+    }
+  }
+}
