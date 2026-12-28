@@ -75,6 +75,11 @@
         "verbatim": false
       },
       {
+        "id": "Retrying the model request (1/10)",
+        "title": "Retrying the model request (1/10)",
+        "verbatim": true
+      },
+      {
         "id": "sqls 仍未安装",
         "title": "sqls 仍未安装",
         "verbatim": false
