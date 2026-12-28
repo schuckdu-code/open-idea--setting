@@ -5,6 +5,11 @@
   "notifications": {
     "muted": [
       {
+        "id": "已提交 29 个文件: 摄像头事件计入申通算法识别",
+        "title": "已提交 29 个文件: 摄像头事件计入申通算法识别",
+        "verbatim": false
+      },
+      {
         "id": "app.settingsSync",
         "title": "Settings synced",
         "verbatim": false
@@ -12,6 +17,11 @@
       {
         "id": "build-sync-maven",
         "title": "Maven sync finished with errors",
+        "verbatim": false
+      },
+      {
+        "id": "Checked out feature_99gc05_CHENGBEN-issue-1030",
+        "title": "Checked out feature_99gc05_CHENGBEN-issue-1030",
         "verbatim": false
       },
       {
@@ -57,6 +67,11 @@
       {
         "id": "vcs.branch-update",
         "title": "已更新 1 个分支",
+        "verbatim": false
+      },
+      {
+        "id": "vcs.remote",
+        "title": "已推送 1 个提交到 origin/feature_bl4nl2_CHENGBEN-issue-1158",
         "verbatim": false
       }
     ]
