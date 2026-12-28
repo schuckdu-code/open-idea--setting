@@ -5,6 +5,11 @@
   "notifications": {
     "muted": [
       {
+        "id": "app.settingsSync",
+        "title": "Settings synced",
+        "verbatim": false
+      },
+      {
         "id": "tools-install-marksman",
         "title": "Marksman (Markdown) installed",
         "verbatim": false
