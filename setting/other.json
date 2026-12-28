@@ -10,6 +10,11 @@
         "verbatim": false
       },
       {
+        "id": "build-sync-maven",
+        "title": "Maven sync finished with errors",
+        "verbatim": false
+      },
+      {
         "id": "tools-install-marksman",
         "title": "Marksman (Markdown) installed",
         "verbatim": false
