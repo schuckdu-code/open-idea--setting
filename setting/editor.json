@@ -21,7 +21,9 @@
     },
     "tabs": {
       "multipleRows": true,
-      "pinnedSeparateRow": true
+      "pinnedSeparateRow": true,
+      "placement": "left",
+      "smallLabels": true
     }
   }
 }
