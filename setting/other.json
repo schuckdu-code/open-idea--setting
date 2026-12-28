@@ -25,5 +25,10 @@
         "verbatim": false
       }
     ]
+  },
+  "vcs": {
+    "commit": {
+      "reformat": true
+    }
   }
 }
