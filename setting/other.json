@@ -90,6 +90,11 @@
         "verbatim": false
       },
       {
+        "id": "vcs.mergeCleanup.[\"feature_99gc05_CHENGBEN-issue-1030\",\"/Users/schuck/Desktop/sto_project/kunlun-visualized-parent/kunlun-visualized\"]",
+        "title": "已将 feature_99gc05_CHENGBEN-issue-1030 合并到 release_6nta4f_alitest",
+        "verbatim": false
+      },
+      {
         "id": "vcs.remote",
         "title": "已推送 1 个提交到 origin/feature_bl4nl2_CHENGBEN-issue-1158",
         "verbatim": false
