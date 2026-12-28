@@ -15,6 +15,11 @@
         "verbatim": false
       },
       {
+        "id": "已提交 6 个文件: feat(automation): 取消调度后写入排队恢复时间并重置人工调度倒计时",
+        "title": "已提交 6 个文件: feat(automation): 取消调度后写入排队恢复时间并重置人工调度倒计时",
+        "verbatim": false
+      },
+      {
         "id": "已提交 6 个文件: fix(automation): 确认驶离未传optType时默认按卸货页面处理",
         "title": "已提交 6 个文件: fix(automation): 确认驶离未传optType时默认按卸货页面处理",
         "verbatim": false
