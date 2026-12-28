@@ -1,7 +1,7 @@
 {
   "appearance": {
     "locale": "zh",
-    "theme": "plugin:xcode-dark.theme/xcode-dark",
+    "theme": "dark",
     "uiFontFamily": "OpenMono Nerd",
     "uiFontSize": 12,
     "useCustomFont": true

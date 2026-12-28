@@ -15,6 +15,16 @@
         "verbatim": false
       },
       {
+        "id": "code-insight.hint",
+        "title": "Only one usage in Project Files. Press ⌥⌘F7 again to search in 'Project and Libraries'",
+        "verbatim": false
+      },
+      {
+        "id": "Installed Night Owl 1.1.0",
+        "title": "Installed Night Owl 1.1.0",
+        "verbatim": false
+      },
+      {
         "id": "Installed Rainbow Things 0.15.0",
         "title": "Installed Rainbow Things 0.15.0",
         "verbatim": false
@@ -32,6 +42,16 @@
       {
         "id": "tools-install-marksman",
         "title": "Marksman (Markdown) installed",
+        "verbatim": false
+      },
+      {
+        "id": "Uninstalled Night Owl",
+        "title": "Uninstalled Night Owl",
+        "verbatim": false
+      },
+      {
+        "id": "Uninstalled Xcode Dark Theme",
+        "title": "Uninstalled Xcode Dark Theme",
         "verbatim": false
       },
       {
