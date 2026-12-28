@@ -35,6 +35,11 @@
         "verbatim": false
       },
       {
+        "id": "Checked out release_6nta4f_alitest",
+        "title": "Checked out release_6nta4f_alitest",
+        "verbatim": false
+      },
+      {
         "id": "code-insight.hint",
         "title": "Only one usage in Project Files. Press ⌥⌘F7 again to search in 'Project and Libraries'",
         "verbatim": false
