@@ -10,6 +10,11 @@
         "verbatim": false
       },
       {
+        "id": "agents.commitMessage",
+        "title": "Commit message not replaced",
+        "verbatim": false
+      },
+      {
         "id": "app.settingsSync",
         "title": "Settings synced",
         "verbatim": false
@@ -42,6 +47,11 @@
       {
         "id": "Installed Xcode Dark Theme 1.0.1",
         "title": "Installed Xcode Dark Theme 1.0.1",
+        "verbatim": false
+      },
+      {
+        "id": "refactor.workspaceEdit",
+        "title": "Refactoring applied",
         "verbatim": false
       },
       {

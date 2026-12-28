@@ -1,3 +1,4 @@
 {
-  "openidea.markdown.defaultMode": "split"
+  "openidea.markdown.defaultMode": "split",
+  "openidea.vcs.diffOptions": "{\"mode\":\"split\",\"ignore\":\"none\",\"highlight\":\"words\",\"collapse\":true,\"syncScroll\":true,\"alignChanges\":false,\"softWrap\":false,\"showWhitespaces\":false,\"showLineNumbers\":true,\"showIndentGuides\":false,\"breadcrumbs\":\"hidden\",\"imageMode\":\"sideBySide\"}"
 }
