@@ -1,7 +1,7 @@
 {
   "appearance": {
     "accent": "#3871e1",
-    "compactMode": true,
+    "compactMode": false,
     "contrastScrollbars": true,
     "differentToolWindowBackground": true,
     "locale": "zh",

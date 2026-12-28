@@ -20,6 +20,11 @@
         "verbatim": false
       },
       {
+        "id": "app.cli",
+        "title": "openidea 命令已安装",
+        "verbatim": false
+      },
+      {
         "id": "app.settingsSync",
         "title": "Settings synced",
         "verbatim": false
