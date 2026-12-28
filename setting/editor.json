@@ -22,7 +22,7 @@
     "tabs": {
       "multipleRows": true,
       "pinnedSeparateRow": true,
-      "placement": "right",
+      "placement": "top",
       "smallLabels": true
     }
   }
