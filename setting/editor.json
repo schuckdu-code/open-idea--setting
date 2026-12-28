@@ -18,6 +18,10 @@
           "foreground": "#be38f3"
         }
       }
+    },
+    "tabs": {
+      "multipleRows": true,
+      "pinnedSeparateRow": true
     }
   }
 }
