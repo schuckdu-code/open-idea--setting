@@ -105,6 +105,11 @@
         "verbatim": false
       },
       {
+        "id": "No changes to roll back",
+        "title": "No changes to roll back",
+        "verbatim": false
+      },
+      {
         "id": "refactor.workspaceEdit",
         "title": "Refactoring applied",
         "verbatim": false
