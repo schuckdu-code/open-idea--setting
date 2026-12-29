@@ -15,6 +15,11 @@
         "verbatim": false
       },
       {
+        "id": "已提交 3 个文件: feat(automation): 班次判定优先解析后一天班次并支持绝对时间区间配置",
+        "title": "已提交 3 个文件: feat(automation): 班次判定优先解析后一天班次并支持绝对时间区间配置",
+        "verbatim": false
+      },
+      {
         "id": "已提交 4 个文件: 改用AI调度中心配置替代灰度中心白名单",
         "title": "已提交 4 个文件: 改用AI调度中心配置替代灰度中心白名单",
         "verbatim": false
