@@ -2,6 +2,7 @@
   "c4c4c592-daa3-4f7d-976b-c03e2fbb448a": {
     "allon2.mybatis-helper": "MyBatis Helper",
     "hwajin.rainbow-things": "Rainbow Things",
-    "jhzhang.apifox-helper": "Apifox Helper for OpenIDEA"
+    "jhzhang.apifox-helper": "Apifox Helper for OpenIDEA",
+    "ritsu.git-inline-blame": "Git Inline Blame"
   }
 }
