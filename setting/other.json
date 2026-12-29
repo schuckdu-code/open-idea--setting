@@ -70,6 +70,11 @@
         "verbatim": false
       },
       {
+        "id": "Checked out release_wqd0mf_alitest",
+        "title": "Checked out release_wqd0mf_alitest",
+        "verbatim": false
+      },
+      {
         "id": "code-insight.hint",
         "title": "Only one usage in Project Files. Press ⌥⌘F7 again to search in 'Project and Libraries'",
         "verbatim": false
