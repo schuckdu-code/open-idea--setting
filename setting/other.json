@@ -30,6 +30,11 @@
         "verbatim": false
       },
       {
+        "id": "AiDispatchSwitchUtil.java：冲突已解决",
+        "title": "AiDispatchSwitchUtil.java：冲突已解决",
+        "verbatim": false
+      },
+      {
         "id": "app.cli",
         "title": "openidea 命令已安装",
         "verbatim": false
@@ -125,8 +130,18 @@
         "verbatim": false
       },
       {
+        "id": "vcs.conflicts",
+        "title": "Merge conflicts",
+        "verbatim": false
+      },
+      {
         "id": "vcs.mergeCleanup.[\"feature_99gc05_CHENGBEN-issue-1030\",\"/Users/schuck/Desktop/sto_project/kunlun-visualized-parent/kunlun-visualized\"]",
         "title": "已将 feature_99gc05_CHENGBEN-issue-1030 合并到 release_6nta4f_alitest",
+        "verbatim": false
+      },
+      {
+        "id": "vcs.mergeCleanup.[\"feature_bl4nl2_CHENGBEN-issue-1158\",\"/Users/schuck/Desktop/sto_project/kunlun-visualized-parent/kunlun-visualized\"]",
+        "title": "已将 feature_bl4nl2_CHENGBEN-issue-1158 合并到 release_la36we_alitest",
         "verbatim": false
       },
       {
