@@ -1,5 +1,8 @@
 {
   "general": {
+    "confirmExit": false,
+    "hibernateInactiveTabs": true,
+    "hibernateInactiveTabsMinutes": 10,
     "openProjectIn": "new"
   },
   "notifications": {
