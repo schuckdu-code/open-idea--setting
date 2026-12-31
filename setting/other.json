@@ -172,6 +172,11 @@
         "verbatim": false
       },
       {
+        "id": "tools-install-java-analyzer",
+        "title": "java-analyzer installed",
+        "verbatim": false
+      },
+      {
         "id": "tools-install-marksman",
         "title": "Marksman (Markdown) installed",
         "verbatim": false
