@@ -132,6 +132,11 @@
         "verbatim": false
       },
       {
+        "id": "java-analyzer",
+        "title": "java-analyzer",
+        "verbatim": false
+      },
+      {
         "id": "No changes to roll back",
         "title": "No changes to roll back",
         "verbatim": false
@@ -164,6 +169,11 @@
       {
         "id": "Retrying the model request (7/10)",
         "title": "Retrying the model request (7/10)",
+        "verbatim": true
+      },
+      {
+        "id": "Retrying the model request (8/10)",
+        "title": "Retrying the model request (8/10)",
         "verbatim": true
       },
       {
