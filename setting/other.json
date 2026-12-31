@@ -1,4 +1,8 @@
 {
+  "database": {
+    "alternateRowColors": true,
+    "inEditorResults": false
+  },
   "general": {
     "confirmExit": false,
     "hibernateInactiveTabs": true,
