@@ -8,6 +8,11 @@
   "notifications": {
     "muted": [
       {
+        "id": "已创建并切换到 feature/1231-onway",
+        "title": "已创建并切换到 feature/1231-onway",
+        "verbatim": false
+      },
+      {
         "id": "已提交 1 个文件: feat(automation): 人工调度时取消目标口靠口与预留占用任务",
         "title": "已提交 1 个文件: feat(automation): 人工调度时取消目标口靠口与预留占用任务",
         "verbatim": false
